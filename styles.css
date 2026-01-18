@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #2c2c2c, #4b4848);
+    padding: 40px;
+}
+
+
+.cv {
+    max-width: 950px;
+    margin: auto;
+    background: #f7f7f7;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* IZQUIERDA */
+.left {
+    padding: 50px;
+}
+
+.left h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.left h1 span {
+    font-weight: 300;
+}
+
+.left h3 {
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.left h2 {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.left p, .left li {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.left ul {
+    padding-left: 18px;
+}
+
+.date {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* DERECHA */
+.right {
+    background: #3d404e;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.right img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+.right h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin: 20px 0 10px;
+}
+
+.right p, .right li {
+    font-size: 14px;
+    color: #fffcfc;
+    margin-bottom: 6px;
+}
+
+.right ul {
+    list-style: none;
+}
